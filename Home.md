@@ -18,6 +18,7 @@ Prerequisites
 The prerequisites to this post are Docker essentials and Kubernests essentials. We are not going to discuss the basics such as what is a container or what is Kubernetes, rather, we will see how to build a Kubernetes cluster on Azure AKS. Below are the prerequisites you should know before going through this article
 
 Docker Essentials
+
 You need to understand Docker concepts such as creating images, container management, etc. Below are some of the links that you can understand about Docker if you are new.
 * Docker Docs
 * Docker — A Beginner’s guide to Dockerfile with a sample project
